@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>오늘의 날씨</title>
 
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="./styles/reset.css">
     <link rel="stylesheet" href="./styles/index.css">
     <link rel="stylesheet" href="./styles/responsive.css">
@@ -13,6 +15,26 @@
     <script src="./scripts/weather.js" defer></script>
 </head>
 <body>
-    
+    <main>
+        <div class="container">
+            <div class="wrap">
+                <div class="header">
+                    <h1>오늘의 날씨</h1>
+                    <button type="button" id="reset" title="날씨 새로고침하기">날씨 새로고침</button>
+                </div>
+                <div class="weather">
+                    <div class="row1">
+                        <h2>지역</h2>
+                        <p>기온</p>
+                    </div>
+                    <div class="row2">
+                        <img src="./images/cloud.png" alt="흐림">
+                        <span>흐림</span>
+                    </div>
+                    <div class="row3"><p>오늘의 날씨는 <span>흐림</span>입니다.</p></div>
+                </div>
+            </div>
+        </div>
+    </main>
 </body>
 </html>

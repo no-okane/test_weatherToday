@@ -1,0 +1,8 @@
+@media screen and (max-width: 1023px) {
+    main .container {max-width: 1023px;}
+}
+
+@media screen and (max-width: 767px) {
+    main .container {max-width: 767px;}
+    main .container .wrap .weather .row1 {flex-flow: column nowrap; align-items: center; gap: 20px; justify-content: flex-start;}
+}
